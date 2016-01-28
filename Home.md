@@ -6,7 +6,7 @@ Visitors should be able to quickly get a sense of what we're doing and why. We h
 “We envision a world in which the government has the tools they need to bring about a culture change that will vastly improve the way we create software, saving billions of dollars while delivering great services to the public.”
 
 
-## Key Information
+## Key Information for Present Iteration
 
 - [Who are we helping?](Personas)
 - [What are their goals and pain points?](Problem-Statement)
