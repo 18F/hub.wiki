@@ -1,4 +1,4 @@
-# Problem Statement - 1/7/16
+# Problem Statement - January 2016
 
 When 18F started, its leadership was largely occupied by work outside of 18F to create processes that would allow 18F to operate. There was an assumption that if we hired smart people, they would figure it out. Employees wrote lots of documentation in both Google Docs and GitHub, but soon realized that that [documentation was rather opaque to those who were new to the organization.](https://docs.google.com/document/d/1QLJvUxewYf7Ve-B-1gADfpv03w__mp_d0ovgisd-12k/edit) We lacked an effective knowledge-sharing infrastructure, and no accepted practices for onboarding people. 
 
