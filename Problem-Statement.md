@@ -8,13 +8,19 @@ Things have greatly improved over the course of 2015. We now have more documenta
 ## Problems
 
 - Need-to-know content is still hard to find: People are still confused about where to find essential information and this causes a lot of unnecessary communication overhead (for leadership, operations, guild leads, product, etc) that won't scale as we grow. And it makes it harder for new hires to get up to speed and 18F employees in general to do their work.
+
 - Basic data about people and projects is difficult to ascertain: There is no canonical place to find information about teams and projects and this creates inefficiencies, miscommunications and unnecessary overhead to the functioning of the company as a whole, and for projects in particular.
+
 - 18F’s information does not hang off of a single architecture: We have a lot of information, but it's not organized in any particular structure, and people are not sure where to publish what, and inhibits them from contributing to the success of the organization
 
 ## Goals
 
-- Eliminate confusion between the Handbook and the Hub, and make it clear to 18F where they can go to find the content they are searching for
+- Eliminate confusion between the Handbook and the Hub, and make it clear to 18F where they can go to find the content they are trying to find.
+
 - Eliminate as much as possible the need for people to go to multiple places to get information they need to do their jobs. This may not be entirely achievable in the short term, but we want to significantly improve the experience in this iteration. 
+
 - Conduct discovery on enabling content creation according to content standards and architecture developed by wg-content or g-content
+
 - Surface the team/project data already in the API and get feedback
+
 - Continue research into all of 18F to learn more about our users and their goals
