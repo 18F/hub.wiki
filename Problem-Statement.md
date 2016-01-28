@@ -27,6 +27,3 @@ Things have greatly improved over the course of 2015. We now have more documenta
 - Conduct discovery on enabling content creation according to content standards and architecture developed by wg-content or g-content
 - Surface the team/project data already in the API and get feedback
 - Continue research into all of 18F to learn more about our users and their goals
-
-
-## Hypotheses
