@@ -1,4 +1,4 @@
-# Hypotheses
+# How are we going to help our users?
 
 - Creating a simple, easy-to-use "content browser" (the Hub itself?) will allow laypeople to more easily navigate 
 across all of 18F's internal content, no matter where it was originally published (and make it easier for them to direct others to it). 
