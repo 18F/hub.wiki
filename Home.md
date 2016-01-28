@@ -5,6 +5,8 @@ Visitors should be able to quickly get a sense of what we're doing and why. We h
 ## High Level Vision
 “We envision a world in which the government has the tools they need to bring about a culture change that will vastly improve the way we create software, saving billions of dollars while delivering great services to the public.”
 
+## Vision for the Hub
+"We want to make it easy for people to find essential information needed to do their jobs, and to contribute to establishing and communicating IT best practices to internal and external audiences. We want to do this in a way that is light-weight and reusable."
 
 ## Key Information for Present Iteration
 
