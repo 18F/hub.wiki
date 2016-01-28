@@ -1,4 +1,6 @@
-This wiki is intended to give people a high level view into the project and is aimed at our users, and anyone else who is interested. We work in a user-centered and agile way: We tie our delivery schedule to user needs, we strive to iterate quickly so that we can get feedback from our users. Visitors should be able to quickly see these details.
+This wiki is intended to give people a high level view into the project and is aimed at our users, and anyone else who is interested. We work in a user-centered and agile way: We tie our delivery schedule to user needs, we strive to iterate quickly so that we can get feedback from our users. [Our hypotheses are tested so that we ensure we are delivering value.](http://www.slideshare.net/jseiden/2012-feb-25-agile-ux-nyc-seiden-requirements-to-hypotheses?from=ss_embed)
+
+Visitors should be able to quickly see these details.
 
 ## Key Documents
 
