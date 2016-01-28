@@ -5,4 +5,4 @@ This wiki is intended to give people a high level view into the project and is a
 - [Who are we helping?](Personas)
 - [What are their goals and pain points?](Problem-Statement)
 - [How are we going to help them?](Hypotheses)
-- [How do we measure success?]
+- [How do we measure success?](Metrics)
