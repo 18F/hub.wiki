@@ -8,3 +8,8 @@ Visitors should be able to quickly get a sense of what we're doing and why. We h
 - [What are their goals and pain points?](Problem-Statement)
 - [How are we going to help them?](Hypotheses)
 - [How do we measure success?](Metrics)
+
+## Key Resources
+
+- [Hub](hub.18f.gov/)
+- [Handbook](handbook.18f.gov)
