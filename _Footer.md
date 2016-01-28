@@ -1,1 +1,1 @@
-[Home](Home) | [Personas](Personas) | [Problem Statement](Problem-Statement) | [Hypotheses](Hypotheses) | [Measurement](Measurement)
+[Home](Home) | [Personas](Personas) | [Problem Statement](Problem-Statement) | [Hypotheses](Hypotheses) | [Measurement](Hypotheses#measurement)
