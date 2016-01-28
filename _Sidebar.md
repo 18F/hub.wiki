@@ -1,4 +1,4 @@
 ## Process
 
-[Problem Statement](Problem-Statement)
-[Hypotheses](Hypotheses)
+- [Problem Statement](Problem-Statement)
+- [Hypotheses](Hypotheses)
