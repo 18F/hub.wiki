@@ -2,7 +2,7 @@ This wiki is intended to give people a high level view into the project and is a
 
 Visitors should be able to quickly see these details.
 
-## Key Documents
+## Key Information
 
 - [Who are we helping?](Personas)
 - [What are their goals and pain points?](Problem-Statement)
