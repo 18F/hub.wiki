@@ -4,16 +4,6 @@ When 18F started, its leadership was largely occupied by work outside of 18F to 
 
 Things have greatly improved over the course of 2015. We now have more documentation, and it is more accessible than it used to be. We have also created the [18F Handbook](https://github.com/18f/handbook), which serves as the canonical source of all information 18F. However, information remains distributed and people are still confused about where to find things.
 
-## Personae
-
-- [Leadership](https://docs.google.com/document/d/13E9BsTNAdiKJKDgZA7Rirzi3FbWe8Ab3-BBB1ACw7GA/edit)
-- [Business Strategy](https://docs.google.com/document/d/1kHos-N5FKurpg8Bxo-DZBJfmaXA6oEjvXyrhVTHm_S8/edit0)
-- [Product](https://docs.google.com/document/d/117QpaDeynFcpkNeLyA8H4CVtoRB_7QIS8c4JWW7V26k/edit)
-- [Guild Lead](https://docs.google.com/document/d/1XDHxypgJNAR0E-mr-egbofpU4dq-_SkVzkEsBUyVQG0/edit)
-- [Reflective Practitioner](https://docs.google.com/document/d/1ri5FuKw8sv-3gOiwNjXTz7J43RKhft-EEoZVqO-QoEg/edit)
-- [Operations](https://docs.google.com/a/gsa.gov/document/d/12uT8ZLK5Beixn36dH3ub4W50I79EIQXr4e8_YQGnnjA/edit?usp=drive_web)
-- [Talent](https://docs.google.com/document/d/1cwNAxs6PdQef_VcDNSMv3MDX9kWIm3wq2tOEZl4-78I/edit)
-
 ## Problems
 
 - Need-to-know content is still hard to find: People are still confused about where to find essential information and this causes a lot of unnecessary communication overhead (for leadership, operations, guild leads, product, etc) that won't scale as we grow. And it makes it harder for new hires to get up to speed and 18F employees in general to do their work.
