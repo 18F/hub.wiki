@@ -1,4 +1,4 @@
-This wiki is a guide to the Hub project. It contains information about our process and some details on what we're doing. We work in a user-centered and agile way: We tie our delivery schedule to user needs, we strive to iterate quickly so that we can get feedback from our users.
+This wiki is intended to give people a high level view into the project and is aimed at our users, and anyone else who is interested. We work in a user-centered and agile way: We tie our delivery schedule to user needs, we strive to iterate quickly so that we can get feedback from our users. Visitors should be able to quickly see these details.
 
 ## Key Documents
 
