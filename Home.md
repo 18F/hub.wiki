@@ -2,11 +2,8 @@ This wiki is intended to give people a high level view into the project and is a
 
 Visitors should be able to quickly get a sense of what we're doing and why. We hope to continue adding value to this wiki as we get feedback from our users.
 
-## High Level Vision
-“We envision a world in which the government has the tools they need to bring about a culture change that will vastly improve the way we create software, saving billions of dollars while delivering great services to the public.”
-
-## Vision for the Hub
-"We want to make it easy for people to find essential information needed to do their jobs, and to contribute to establishing and communicating IT best practices to internal and external audiences. We want to do this in a way that is light-weight and reusable."
+## Vision
+"We want to make it easy for people to find essential information needed to do their jobs, and to contribute to establishing and communicating 18F best practices to internal and external audiences. We want to do this in a way that is light-weight and reusable."
 
 ## Key Information for Present Iteration
 
