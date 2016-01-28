@@ -8,5 +8,3 @@ Combining the Hub content and the Handbook content (and guides?) into one interf
 
 - Creating a UI for the Hub will make it easier for people to find the most up to date content wherever it exists
 Other agencies in the government would want to set up something like this for themselves with a low barrier to entry for developers to stand up a tool like this.
-
-- Internal teams would benefit from seeing a graph of team members/projects.
