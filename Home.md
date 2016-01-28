@@ -2,7 +2,7 @@ This wiki is intended to give people a high level view into the project and is a
 
 Visitors should be able to quickly get a sense of what we're doing and why. We hope to continue adding value to this wiki as we get feedback from our users.
 
-Our vision:
+## High Level Vision
 “We envision a world in which the government has the tools they need to bring about a culture change that will vastly improve the way we create software, saving billions of dollars while delivering great services to the public.”
 
 
