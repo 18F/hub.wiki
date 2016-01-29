@@ -1,6 +1,6 @@
 # How are we going to help our users?
 
-- Creating a simple, easy-to-use "content browser" (the Hub itself?) will allow laypeople to more easily navigate 
+- Creating a simple, easy-to-use "content browser" (the Hub itself?) will allow 18F employees to more easily navigate 
 across all of 18F's internal content, no matter where it was originally published (and make it easier for them to direct others to it). 
 
 - Working with the g-content on content standards and an overall 18F content information architecture will give us information we can use to build tools to help people publish content in the right way to the right places.
