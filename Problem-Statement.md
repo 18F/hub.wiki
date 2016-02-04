@@ -5,7 +5,7 @@ When 18F started, its leadership was largely occupied by work outside of 18F to 
 
 Things have greatly improved over the course of 2015. We now have more documentation, and it is more accessible than it used to be. We have also created the [18F Handbook](https://github.com/18f/handbook), which serves as the canonical source of all information 18F. However, information remains distributed and people are still confused about where to find things.
 
-## Problems
+## Problems: What are we solving for in this iteration?
 
 - Need-to-know content is still hard to find: People are still confused about where to find essential information and this causes a lot of unnecessary communication overhead (for leadership, operations, guild leads, product, etc) that won't scale as we grow. And it makes it harder for new hires to get up to speed and 18F employees in general to do their work.
 
