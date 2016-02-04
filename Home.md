@@ -9,8 +9,8 @@ This wiki is intended to give people a high level view into the project and is a
 
 - [Who are we helping?](Problem-Statement#who-are-we-helping)
 - [What are their goals and pain points?](Problem-Statement#what-are-our-users-goals-and-pain-points)
-- [How are we going to help them?](Problem-Statement#hypotheses-how-are-we-going-to-help-them)
-- [How do we measure success?](Problem-Statement#success-metrics-how-do-we-measure-success)
+- [How are we going to help them?](Problem-Statement#how-are-we-going-to-help-them)
+- [How do we measure success?](Problem-Statement#how-do-we-measure-success)
 
 ## Key Links
 
