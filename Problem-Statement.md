@@ -13,7 +13,7 @@ Things have greatly improved over the course of 2015. We now have more documenta
 
 - 18F’s information does not hang off of a single architecture: We have a lot of information, but it's not organized in any particular structure, and people are not sure where to publish what, and inhibits them from contributing to the success of the organization
 
-## Goals: What do we hope to accomplish in this iteration
+## Goals: How are we going to help our users?
 
 - Eliminate confusion between the Handbook and the Hub, and make it clear to 18F where they can go to find the content they are trying to find.
 
