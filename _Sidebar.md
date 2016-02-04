@@ -1,6 +1,6 @@
 ## Process
 
-- [Personas](Personas)
-- [Problem Statement](Problem-Statement)
-- [Hypotheses](Hypotheses#how-are-we-going-to-help-our-users)
-- [Measurement](Hypotheses#how-do-we-measure-success)
+- [Personas](Problem-Statement#who-are-we-helping)
+- [Problem Statement](Problem-Statement#what-are-our-users-goals-and-pain-points)
+- [Hypotheses](Problem-Statement#hypotheses-how-are-we-going-to-help-them)
+- [Measurement](Problem-Statement#success-metrics-how-do-we-measure-success)
