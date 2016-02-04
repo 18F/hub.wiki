@@ -13,7 +13,7 @@ Things have greatly improved over the course of 2015. We now have more documenta
 
 - 18F’s information does not hang off of a single architecture: We have a lot of information, but it's not organized in any particular structure, and people are not sure where to publish what, and inhibits them from contributing to the success of the organization
 
-## Goals of this iteration
+## Goals: What do we hope to accomplish in this iteration
 
 - Eliminate confusion between the Handbook and the Hub, and make it clear to 18F where they can go to find the content they are trying to find.
 
@@ -25,7 +25,7 @@ Things have greatly improved over the course of 2015. We now have more documenta
 
 - Continue research into all of 18F to learn more about our users and their goals
 
-## How are we going to achieve our goals?
+## Hypotheses: How are we going to achieve our goals?
 
 - Create a simple, easy-to-use "content browser" (the Hub itself?) that will allow 18F employees to more easily navigate across all of 18F's internal content, no matter where it was originally published (and make it easier for them to direct others to it). 
 
@@ -36,7 +36,7 @@ Combining the Hub content and the Handbook content (and guides?) into one interf
 
 - Surface team data in a easy to use page where users can quickly find out about who works here, what they do, and what projects they're working on. 
 
-## How do we measure success?
+## Success Metrics: How do we measure success?
 
 - The content will better achieve its goals - to bring new hires up to speed quickly and to help 18F employees do their jobs. We hope this will result in less overhead for the comms team and leadership as measured by requests for links in Slack and visits to the Handbook (GA)
 
