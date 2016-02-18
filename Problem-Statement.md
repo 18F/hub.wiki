@@ -62,3 +62,7 @@ Combining the Hub content and the Handbook content (and guides?) into one interf
 - Tracking whether people actually click through in the search results will help us know if we are successful. If the ratio of click-throughs/searches is high, we know we are on the right track.
 
 - Continuing to check in with our users - informally, and with the @spokes user group on Slack.
+
+## What are the Risks?
+
+- Are we building something that we could buy? We have chosen as a team to proceed with a homegrown solution because we could not find a third party solution that was both open source, and would give us what we need. This freed us up to be creative in our solution, and make it fit our existing processes. But, there is a cost. We should keep an eye on this.
