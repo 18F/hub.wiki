@@ -24,7 +24,7 @@ Things have greatly improved over the course of 2015. We now have more documenta
 
 - Basic data about people and projects is difficult to ascertain: There is no canonical place to find information about teams and projects and this creates inefficiencies, miscommunications and unnecessary overhead to the functioning of the company as a whole, and for projects in particular.
 
-- 18F’s information does not hang off of a single architecture: We have a lot of information, but it's not organized in any particular structure, and people are not sure where to publish what, and inhibits them from contributing to the success of the organization
+- 18F has a lot of documentation, but it's not organized in any particular structure, and people are not sure where to publish what, and inhibits them from contributing to the success of the organization
 
 ## Goals
 
