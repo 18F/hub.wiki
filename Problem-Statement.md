@@ -51,6 +51,8 @@ Combining the Hub content and the Handbook content (and guides?) into one interf
 
 - Surface team data in a easy to use page where users can quickly find out about who works here, what they do, and what projects they're working on. 
 
+- More research will give us a better sense of what our users are trying to accomplish via documentation, and that will help us come up with solutions that match their goals.
+
 # How do we measure success?
 
 ## Success Metrics
